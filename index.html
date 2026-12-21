@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JTZE – prototyp webu</title>
+<meta name="claude:search" content="Klikací prototyp webu zemědělské skupiny JTZE se dvěma stránkami: Homepage a Pro vlastníky půdy. Dá se mezi nimi přepínat, filtrovat seznam firem, rozbalovat časté dotazy a zkoušet formuláře. Velké fotografie, zelená barevnost, písmo Poppins. Web prototype, mockup, landing page.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-sprout" viewBox="0 0 48 48"><path d="M24 42V22M24 22c0-8 6-12 14-12 0 8-6 12-14 12zM24 28c0-6-5-10-12-10 0 7 5 10 12 10z"/></symbol>
+<symbol id="i-people" viewBox="0 0 48 48"><circle cx="24" cy="16" r="6"/><path d="M12 40c0-8 5-12 12-12s12 4 12 12"/></symbol>
+<symbol id="i-pin" viewBox="0 0 48 48"><path d="M24 44s14-12 14-24a14 14 0 1 0-28 0c0 12 14 24 14 24z"/><circle cx="24" cy="20" r="5"/></symbol>
+<symbol id="i-phone" viewBox="0 0 48 48"><path d="M14 8h6l3 8-4 3a22 22 0 0 0 10 10l3-4 8 3v6c0 2-2 4-4 4C20 38 10 28 10 12c0-2 2-4 4-4z"/></symbol>
+<symbol id="i-doc" viewBox="0 0 48 48"><path d="M14 6h14l8 8v28H14zM28 6v8h8M19 24h12M19 31h12"/></symbol>
+<symbol id="i-heart" viewBox="0 0 48 48"><path d="M24 40S8 30 8 19a8 8 0 0 1 16-3 8 8 0 0 1 16 3c0 11-16 21-16 21z"/></symbol>
+<symbol id="i-coin" viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M24 14v20M29 19h-7a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6h-8"/></symbol>
+<symbol id="i-home" viewBox="0 0 48 48"><path d="M8 22L24 8l16 14M12 20v20h24V20M20 40V28h8v12"/></symbol>
+<symbol id="i-shield" viewBox="0 0 48 48"><path d="M24 6l14 6v10c0 10-6 17-14 20-8-3-14-10-14-20V12zM18 24l4 4 8-8"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr"><div class="wrap in">
+  <a class="logo" href="#home" aria-label="JTZE – domů"><img src="img/logo-white.svg" alt="JTZE"></a>
+  <nav class="nav" id="nav" aria-label="Hlavní">
+    <a href="#vlastnici" data-nav="vlastnici">Pro vlastníky půdy</a><a href="#home" data-go="regiony">Společnosti</a><a href="#home" data-go="cinnost">Naše činnost</a><a href="#home" data-go="cinnost">Katalog osiv</a><a href="#home" data-go="kariera">Kariéra</a><a href="#home" data-go="clanky">Zpravodaj</a><a href="#home">O nás</a><a href="#vlastnici" data-go="kontakty">Kontakt</a>
+  </nav>
+  <a class="btn btn-lime cta" href="#vlastnici">Pacht půdy</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</div></header>
+
+<!-- ===================== HOMEPAGE ===================== -->
+<main id="view-home">
+<section class="hero">
+  <img src="img/hero.jpg" alt="">
+  <div class="wrap">
+    <p class="eyebrow">JTZE · Zemědělská skupina</p>
+    <h1>Zemědělství s respektem k půdě a chovaným zvířatům</h1>
+    <p class="lead">Propojujeme zkušenosti našich lidí, moderní technologie a odpovědný přístup k hospodaření. S ohledem na budoucnost.</p>
+  </div>
+</section>
+
+<section class="quick"><div class="wrap g3">
+  <a href="#vlastnici"><svg class="ico"><use href="#i-sprout"/></svg><div><h3>Propachtovávám nebo prodávám půdu</h3><p>Kontakt na vaši firmu, platby, poptávka.</p><span class="link">Pro vlastníky půdy</span></div></a>
+  <a href="#home" data-go="kariera"><svg class="ico"><use href="#i-people"/></svg><div><h3>Hledám práci</h3><p>Volné pozice a program pro absolventy.</p><span class="link">Kariéra</span></div></a>
+  <a href="#home" data-go="regiony"><svg class="ico"><use href="#i-pin"/></svg><div><h3>Hledám firmu ve svém regionu</h3><p>Mapa a kontakty firem skupiny.</p><span class="link">Společnosti</span></div></a>
+</div></section>
+
+<section class="sec"><div class="wrap intro">
+  <p class="big">Každý z našich zemědělských podniků má svou historii, zkušenosti a znalost místního prostředí. Společně sdílíme odborné know-how, technologie a odpovědný přístup k hospodaření.</p>
+  <aside class="box"><div class="t">Skupina JTZE</div><div class="n"><svg class="ico"><use href="#i-pin"/></svg>19</div><p>zemědělských podniků v Čechách, na Moravě a na Slovensku</p><a class="link" href="#home" data-go="regiony">Všechny společnosti</a></aside>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>Hospodaříme s ohledem na budoucnost</h2><p style="margin-top:16px"><a class="link" href="#home">Více o nás</a></p></div>
+  <div class="g4">
+    <article class="tip"><div class="ph"><img src="img/hands.jpg" alt="Ruce držící rostlinu s kořeny a půdou"></div><h3>Péče o půdu a krajinu</h3><p>Podporujeme zdraví a úrodnost půdy, její schopnost zadržovat vodu a odolávat erozi. Dbáme na pestrost krajiny a ochranu přírodních zdrojů.</p></article>
+    <article class="tip"><div class="ph"><img src="img/tractor.jpg" alt="Traktor při zpracování půdy"></div><h3>Šetrné způsoby hospodaření</h3><p>Využíváme postupy, které omezují zbytečné zásahy do půdy, podporují půdní život a přispívají k dlouhodobé udržitelnosti zemědělství.</p></article>
+    <article class="tip"><div class="ph"><img src="img/drone.jpg" alt="Agronom s tabletem a dronem nad polem" style="object-position:75% 50%"></div><h3>Moderní technologie a výzkum</h3><p>Investujeme do precizního zemědělství, spolupracujeme s výzkumnými institucemi a nové poznatky ověřujeme v každodenní praxi.</p></article>
+    <article class="tip"><div class="ph"><img src="img/barn.jpg" alt="Stáj se skotem"></div><h3>Odpovědná péče o zvířata</h3><p>Kvalitní výživa, zdraví a vhodné podmínky chovu jsou základem našeho přístupu k živočišné výrobě.</p></article>
+  </div>
+</div></section>
+
+<section class="sec bg-off" id="cinnost"><div class="wrap mosaic">
+  <div class="hcell"><h2>Naše činnost</h2><p>Rostlinná a živočišná výroba tvoří základ činnosti skupiny JTZE.</p></div>
+  <a class="tile" href="#home"><img src="img/combine.jpg" alt="" style="object-position:62% 50%"><h3>Rostlinná výroba</h3><p>Obiloviny, olejniny, luskoviny i speciální plodiny.</p></a>
+  <a class="tile" href="#home"><img src="img/cows.jpg" alt="" style="object-position:35% 50%"><h3>Živočišná výroba</h3><p>Mléčný a masný skot, konvenčně i ekologicky.</p></a>
+  <a class="tile wide" href="#home"><img src="img/partners.jpg" alt="" style="object-position:50% 20%"><h3>Odrůdový katalog osiv 2025/2026</h3><p>Osiva a směsi AGROSALES pro novou sezónu.</p></a>
+  <a class="tile" href="#vlastnici"><img src="img/tree.jpg" alt="" style="object-position:20% 50%"><h3>Pro vlastníky půdy</h3><p>Vaše půda v dobrých rukou.</p></a>
+</div></section>
+
+<section class="career bg-dk" id="kariera">
+  <img src="img/people.jpg" alt="Tým lidí v poli">
+  <div class="wrap cols">
+    <div><p class="eyebrow">Kariéra v JTZE</p><h2 class="h2s">Za dobrým hospodařením stojí lidé</h2><p>Zemědělství dnes nabízí mnohem více než tradiční práci na poli. Spojuje přírodu, moderní technologie, odbornost i prostor pro osobní rozvoj. Staňte se součástí našeho týmu.</p></div>
+    <div><div class="jobs">
+      <a href="#home"><span><b>Pracovník/ce posklizňového centra</b><small>firma · lokalita</small></span><i>→</i></a>
+      <a href="#home"><span><b>Agronom/ka</b><small>firma · lokalita</small></span><i>→</i></a>
+      <a href="#home"><span><b>Program pro mladé manažery</b><small>JTZE a.s. · různé lokality</small></span><i>→</i></a>
+    </div><a class="btn btn-white" href="#home">Všechny volné pozice</a></div>
+  </div>
+</section>
+
+<section class="sec" id="regiony"><div class="wrap">
+  <div class="head"><h2>Silní díky našim regionům</h2></div>
+  <div class="regions">
+    <div class="map"><svg viewBox="0 0 576 480" id="map" role="img" aria-label="Ilustrační mapa Česka a Slovenska s body podniků">
+      <path d="M90 250l40-40 50-22 65-18 47-20 58-22 52 12 48 20 42 22-30 32-34 22-40 32-46 24-50 14-54 26-56 4-44-22-32-26z" fill="#5C7F71" opacity=".55"/>
+      <path d="M318 302l50-28 70-12 70 16 50 22-44 28-66 14-66 4-44-14z" fill="#284734" opacity=".35"/>
+    </svg><small>ilustrační mapa – finální dodá grafik</small></div>
+    <div>
+      <div class="tabs" role="tablist" id="tabs">
+        <button role="tab" aria-selected="true" data-r="all">Všechny (19)</button><button role="tab" aria-selected="false" data-r="cz">Čechy (11)</button><button role="tab" aria-selected="false" data-r="mo">Morava (5)</button><button role="tab" aria-selected="false" data-r="sk">Slovensko (3)</button>
+      </div>
+      <div class="firms" id="firms" tabindex="0" aria-label="Seznam společností"></div>
+      <a class="btn btn-dark" href="#home">Všechny společnosti →</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec bg-off" id="clanky"><div class="wrap">
+  <div class="head"><h2>Co se u nás děje</h2><p style="margin-top:16px"><a class="link" href="#home">Všechny články</a></p></div>
+  <div class="g3">
+    <a class="art" href="#home"><div class="ph"><img src="img/tree.jpg" alt="" style="object-position:25% 50%"><span class="date">12<small>říj</small></span></div><span class="tag">Péče o půdu</span><h3>Jak chráníme pole před erozí</h3><p>Krátký perex na dva řádky.</p><span class="link">Číst dál</span></a>
+    <a class="art" href="#home"><div class="ph"><img src="img/wheat.jpg" alt=""><span class="date">12<small>říj</small></span></div><span class="tag">Pro vlastníky</span><h3>Dědictví a změna vlastníka: co dělat</h3><p>Krátký perex na dva řádky.</p><span class="link">Číst dál</span></a>
+    <a class="art" href="#home"><div class="ph"><img src="img/drone.jpg" alt=""><span class="date">12<small>říj</small></span></div><span class="tag">Precizní zemědělství</span><h3>Variabilní hnojení krok za krokem</h3><p>Krátký perex na dva řádky.</p><span class="link">Číst dál</span></a>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-block:72px"><div class="wrap"><div class="pod">
+  <div class="l"><div class="cover">JTZE<br>Polcast</div><div><h3>JTZE Polcast</h3><p>Jan Šimek a Dominik Stroukal o zemědělských novinkách.</p></div></div>
+  <div class="r"><a class="btn btn-line" href="#home">YouTube</a><a class="btn btn-line" href="#home">Spotify</a><a class="btn btn-line" href="#home">Apple Podcasts</a></div>
+</div></div></section>
+</main>
+
+<!-- ===================== PRO VLASTNÍKY PŮDY ===================== -->
+<main id="view-vlastnici" hidden>
+<section class="hero small">
+  <img src="img/owners.jpg" alt="Dva muži si prohlížejí klasy v obilném poli" style="object-position:60% 30%">
+  <div class="wrap"><p class="crumb"><a href="#home">Domů</a>  /  Pro vlastníky půdy</p><h1>Pro vlastníky půdy</h1></div>
+</section>
+<nav class="anch" aria-label="Na této stránce"><div class="wrap">
+  <button data-to="stavajici" class="on">Stávající vlastníci</button><button data-to="proc">Proč my</button><button data-to="jak">Jak to probíhá</button><button data-to="prodej">Prodej půdy</button><button data-to="poptavka">Poptávka</button><button data-to="faq">Časté dotazy</button><button data-to="kontakty">Kontakty</button>
+</div></nav>
+
+<section class="sec"><div class="wrap intro">
+  <p class="big">S námi je vaše půda v dobrých rukou. Ať už nám ji propachtováváte, pacht zvažujete, nebo chcete pozemek prodat.</p>
+  <aside class="box"><div class="t">Oddělení správy nemovitostí</div><div class="n tel"><svg class="ico"><use href="#i-phone"/></svg>+420 XXX XXX XXX</div><p>Poradíme, kdo se o váš pozemek stará.</p><button class="link" data-to="kontakty">Kontakty podle kraje</button></aside>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap g3">
+  <div><button class="tile" data-to="stavajici" style="width:100%;text-align:left"><img src="img/tractor.jpg" alt=""><h3>Už nám půdu propachtováváte</h3><p>Pro stávající vlastníky →</p></button><ul class="checks"><li>Kontakt na vaši firmu</li><li>Pacht, platby a změny</li><li>Doporučte nás sousedovi</li></ul></div>
+  <div><button class="tile" data-to="proc" style="width:100%;text-align:left"><img src="img/people.jpg" alt=""><h3>Zvažujete pacht</h3><p>Proč propachtovat nám →</p></button><ul class="checks"><li>Proč právě my</li><li>Jak pacht probíhá</li><li>Nezávazná poptávka</li></ul></div>
+  <div><button class="tile" data-to="prodej" style="width:100%;text-align:left"><img src="img/hands.jpg" alt=""><h3>Chcete pozemek prodat</h3><p>Prodej půdy →</p></button><ul class="checks"><li>Férová nabídka</li><li>Rychlé a jasné jednání</li><li>Poptávkový formulář</li></ul></div>
+</div></section>
+
+<section class="sec" id="stavajici" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>Už nám půdu propachtováváte</h2><p class="sub">Děkujeme za důvěru. Tady vyřešíte nejčastější věci kolem pachtu.</p></div>
+  <div class="g3">
+    <article class="feat"><svg class="ico"><use href="#i-phone"/></svg><h3>Kontakt na vaši firmu</h3><p>Každá firma má svého člověka pro správu pozemků.</p><button class="link" data-to="kontakty">Najít kontakt</button></article>
+    <article class="feat"><svg class="ico"><use href="#i-doc"/></svg><h3>Pacht, platby a změny</h3><p>Změna vlastníka, dědictví, nový účet nebo adresa.</p><button class="link" data-to="poptavka">Nahlásit změnu</button></article>
+    <article class="feat"><svg class="ico"><use href="#i-heart"/></svg><h3>Doporučte nás sousedovi</h3><p>Spokojení vlastníci jsou naše nejlepší reference.</p><a class="link" href="#vlastnici">Doporučit</a></article>
+  </div>
+</div></section>
+
+<section class="band bg-dk"><div class="wrap">
+  <div><h2>Nevíte si rady? Obraťte se na nás</h2><p>Nevíte, která firma se o váš pozemek stará? Zavolejte nebo napište, pomůžeme vám. Pokud svou firmu znáte, najdete ji v seznamu společností.</p><div class="acts"><a class="btn btn-lime" href="#home" data-go="regiony">Seznam společností →</a><span class="btn btn-ghost">Katastrální území ▾</span></div></div>
+  <div class="c"><b>Oddělení správy nemovitostí</b><small>poradí, kdo se o váš pozemek stará</small><span class="tel">+420 XXX XXX XXX</span><small>pozemky@… (adresu doplní JTZE)</small></div>
+</div></section>
+
+<section class="sec bg-off" id="proc"><div class="wrap">
+  <div class="head"><h2>Proč propachtovat půdu právě nám</h2><p class="sub">Férová alternativa – s lidmi z vašeho okolí a stabilním zázemím skupiny.</p></div>
+  <div class="g4">
+    <article class="feat"><svg class="ico"><use href="#i-coin"/></svg><h3>Platíme včas a férově</h3><p>Pachtovné vždy v dohodnutém termínu.</p></article>
+    <article class="feat"><svg class="ico"><use href="#i-sprout"/></svg><h3>Staráme se o půdu</h3><p>Protierozní opatření, meziplodiny, rozbory půdy.</p></article>
+    <article class="feat"><svg class="ico"><use href="#i-home"/></svg><h3>Jsme místní firma</h3><p>Lidé z vašeho okolí, kteří tu hospodaří léta.</p></article>
+    <article class="feat"><svg class="ico"><use href="#i-shield"/></svg><h3>Finanční stabilita</h3><p>Pevný základ pro dlouhodobé působení.</p></article>
+  </div>
+  <div class="refs-h"><h3>Co říkají vlastníci <span class="badge">REFERENCE – K OVĚŘENÍ</span></h3><div class="arrows"><button id="rp" aria-label="Předchozí reference">←</button><button id="rn" aria-label="Další reference">→</button></div></div>
+  <div class="refs" id="refs" tabindex="0">
+    <figure><blockquote>Propachtovávám jim pole přes deset let. Platí vždycky včas a vidím, že se o půdu starají.</blockquote><figcaption>Jméno P., obec · pachtuje od 2014</figcaption></figure>
+    <figure><blockquote>Po tátovi jsem zdědila pár hektarů. Se vším mi pomohli, nemusela jsem nic řešit sama.</blockquote><figcaption>Jméno P., obec · pachtuje od 2019</figcaption></figure>
+    <figure><blockquote>Správce znám osobně a když něco potřebuju, zvedne telefon.</blockquote><figcaption>Jméno P., obec · pachtuje od 2011</figcaption></figure>
+    <figure><blockquote>Smlouva byla srozumitelná, bez drobného písma.</blockquote><figcaption>Jméno P., obec · pachtuje od 2021</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap split">
+  <div><h2 class="h2s">Dlouhodobý pacht = lepší péče o vaši půdu</h2><p>Když víme, že na pozemku budeme hospodařit dlouho, můžeme plánovat osevní postup, zásobní hnojení i protierozní opatření s dlouhou návratností. Ideální je proto pacht na dobu neurčitou s minimálně pětiletou výpovědní lhůtou.</p></div>
+  <div class="ph"><img src="img/hands.jpg" alt="Ruce držící rostlinu s kořeny a půdou"></div>
+</div></section>
+
+<section class="sec bg-off" id="jak"><div class="wrap">
+  <div class="head"><h2>Jak pacht probíhá</h2><p class="sub">Pacht je jednoduchý vztah: vy poskytujete půdu, my práci, know-how, techniku a kapitál a neseme rizika hospodaření. Vy dostáváte pachtovné.</p></div>
+  <ol class="steps" style="padding:0;margin:0">
+    <li><h3>Ozvete se nám</h3><p>Telefonem, e-mailem nebo formulářem.</p></li>
+    <li><h3>Prověříme pozemky</h3><p>Zjistíme, které pozemky vlastníte a které z nich lze obhospodařovat. Případně je společně prohlédneme a navrhneme podmínky.</p></li>
+    <li><h3>Podepíšeme smlouvu</h3><p>Srozumitelně, bez drobného písma.</p></li>
+    <li><h3>Pravidelně platíme</h3><p>A informujeme vás, co se na půdě děje.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="prodej"><div class="wrap split rev">
+  <div class="ph"><img src="img/hero.jpg" alt="Letecký pohled na pole a meze"></div>
+  <div><h2 class="h2s">Chcete pozemek prodat?</h2><p>Vykupujeme zemědělskou půdu za férových podmínek. Prodáváte ji někomu, kdo se o ni bude dál zodpovědně starat.</p><ul><li>Kompletní právní servis zajistíme my</li><li>O ceně se domluvíme individuálně</li></ul><button class="btn btn-dark" data-to="poptavka" data-pick="prodat">Poptat výkup ↓</button></div>
+</div></section>
+
+<section class="sec bg-off" id="poptavka"><div class="wrap formg">
+  <div class="l"><h2 class="h2s">Poptávkový formulář</h2><p>Napište nám, o co máte zájem. Uveďte katastrální území a číslo listu vlastnictví – podle toho poznáme, kdo z kolegů se vám ozve.</p><div class="c"><b>Oddělení správy nemovitostí</b><small>tel. +420 XXX XXX XXX · e-mail</small></div></div>
+  <form class="f" id="form" novalidate>
+    <div class="full"><label>Mám zájem o *</label><div class="radios"><label><input type="radio" name="zajem" id="z-pacht" value="Propachtovat" checked> Propachtovat</label><label><input type="radio" name="zajem" id="z-prodat" value="Prodat"> Prodat</label><label><input type="radio" name="zajem" id="z-jiny" value="Jiný dotaz"> Jiný dotaz</label></div></div>
+    <div><label for="f-jmeno">Jméno a příjmení *</label><input type="text" id="f-jmeno" required></div>
+    <div><label for="f-email">E-mail *</label><input type="email" id="f-email" required></div>
+    <div><label for="f-tel">Telefon (nepovinné)</label><input type="tel" id="f-tel"></div>
+    <div><label for="f-obec">Obec / město</label><input type="text" id="f-obec"></div>
+    <div><label for="f-ku">Katastrální území</label><input type="text" id="f-ku"></div>
+    <div><label for="f-lv">Číslo listu vlastnictví (LV)</label><input type="text" id="f-lv"></div>
+    <div class="full"><label for="f-zprava">Zpráva *</label><textarea id="f-zprava" required></textarea></div>
+    <div class="full end"><label class="agree"><input type="checkbox" id="f-souhlas"> Souhlasím se zpracováním osobních údajů</label><button class="btn btn-dark" type="submit">Odeslat poptávku</button></div>
+    <p class="full note" id="form-msg" role="status" hidden></p>
+  </form>
+</div></section>
+
+<section class="sec" id="faq"><div class="wrap faqg">
+  <h2 class="h2s">Časté dotazy</h2>
+  <div class="faq">
+    <details open><summary>Je platba pachtovného pravidelná? Kdy platíte?</summary><p>Ano. Pachtovné vyplácíme v termínu podle smlouvy. Přesnou odpověď doplní klient.</p></details>
+    <details><summary>Zdědil/a jsem pozemek. Co mám udělat?</summary><p>Odpověď doplní klient.</p></details>
+    <details><summary>Chci pozemek prodat. Jak postupovat?</summary><p>Odpověď doplní klient.</p></details>
+    <details><summary>Na mém pozemku probíhá komplexní pozemková úprava. Co to pro mě znamená?</summary><p>Odpověď doplní klient.</p></details>
+    <details><summary>Mám starou smlouvu – platí ještě? A jak dlouhý pacht doporučujete?</summary><p>Odpověď doplní klient.</p></details>
+    <details><summary>Napsal mi ČEZ kvůli ořezu stromů na mém pozemku. Co s tím?</summary><p>Odpověď doplní klient.</p></details>
+  </div>
+</div></section>
+
+<section class="sec bg-off" id="kontakty"><div class="wrap">
+  <div class="head"><h2>Kontakty podle kraje</h2><p class="sub">Oddělení správy nemovitostí a kontaktní osoby regionálních firem.</p></div>
+  <div class="contacts" id="contacts"></div>
+</div></section>
+</main>
+
+<section class="news"><div class="wrap">
+  <div><h2>Zpravodaj pro vlastníky půdy</h2><p>Několikrát ročně novinky z hospodaření vašeho podniku – co se na polích děje a jak pečujeme o půdu.</p></div>
+  <div><form id="nl" novalidate><input type="email" id="nl-email" placeholder="Váš e-mail" aria-label="Váš e-mail"><button class="btn btn-dark" type="submit">Odebírat</button></form><p class="note" id="nl-msg" role="status">Odesláním souhlasíte se zpracováním osobních údajů.</p></div>
+</div></section>
+
+<footer class="ftr"><div class="wrap">
+  <div class="top"><h2>Jak vám můžeme pomoct?</h2><div><a class="btn btn-white" href="#vlastnici">Pacht půdy</a><a class="btn btn-white" href="#home" data-go="kariera">Volné pozice</a><a class="btn btn-white" href="#home" data-go="regiony">Společnosti</a><a class="btn btn-white" href="#home" data-go="cinnost">Katalog osiv</a></div></div>
+  <div class="cols">
+    <div><img src="img/logo-white.svg" alt="JTZE" style="height:28px"><p>Skupina zemědělských firem v Česku a na Slovensku.</p><p>Facebook · Instagram · LinkedIn · YouTube</p></div>
+    <div><h4>Pro vlastníky půdy</h4><ul><li><a href="#vlastnici">Stávající vlastníci</a></li><li><a href="#vlastnici">Pacht půdy</a></li><li><a href="#vlastnici">Prodej půdy</a></li><li><a href="#vlastnici">Časté dotazy</a></li><li><a href="#vlastnici">Kontakty podle kraje</a></li></ul></div>
+    <div><h4>Společnosti</h4><ul><li><a href="#home">Čechy</a></li><li><a href="#home">Morava</a></li><li><a href="#home">Slovensko ↗ jtze.sk</a></li><li><a href="#home">Mapa společností</a></li></ul></div>
+    <div><h4>Skupina</h4><ul><li><a href="#home">Naše činnost</a></li><li><a href="#home">Katalog osiv</a></li><li><a href="#home">Kariéra</a></li><li><a href="#home">Zpravodaj a Polcast</a></li><li><a href="#home">O nás</a></li><li><a href="#home">Kontakt</a></li></ul></div>
+  </div>
+  <div class="bot"><span>© JTZE a.s. · Sokolovská 700/113a, Praha 8</span><span>Ochrana osobních údajů · Cookies · Publicita EU projektů</span></div>
+</div></footer>
+<div class="proto">Prototyp · ilustrační fotky a zástupné texty</div>
+
+<script src="js/site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
